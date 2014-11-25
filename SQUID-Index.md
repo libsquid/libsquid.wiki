@@ -8,7 +8,7 @@ occupied by a full image.
 
 ![quadtree img](images/squid_quadtree_world.jpg)  
 
-We will use the image above to deomonstrate how the squid quad-tree index is constructed.
+We will use the image above to demonstrate how the squid quad-tree index is constructed.
 The projection used in the illustration is the HSC projection, but the underlying projection
 is not important at this point.  The quad-cube is divided into six [faces](Face).  The
 standard face numbering scheme is shown.  Face 0 is centered on the north pole while face
