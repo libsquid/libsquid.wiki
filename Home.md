@@ -6,6 +6,6 @@ The four projections supported by the LibSQUID library are:
 [QSC Projection](QSC Projection)  
 [HSC Projection](HSC Projection)  
 
-More content coming soon!
+More content coming soon!  
 In the meantime, you can look at the pdf documentation in the libsquid_doc repository.
 
