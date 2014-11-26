@@ -1,5 +1,7 @@
 Welcome to the LibSQUID wiki.  
 
+Here is a list of the primary functions in the [LibSQUID Library](LibSQUID Library).
+
 Here is how the [LibSQUID Quad-Tree Index](SQUID Index) or "SQUID" is constructed. 
 
 The four projections supported by the LibSQUID library are:  
