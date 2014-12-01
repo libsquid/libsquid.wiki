@@ -1,4 +1,6 @@
 Welcome to the LibSQUID wiki.  
+The top-level web page is [here](http://libsquid.github.io).  
+The code repository is [here](https://github.com/libsquid). 
 
 Here is a list of the primary functions in the [LibSQUID Library](LibSQUID Library).
 
