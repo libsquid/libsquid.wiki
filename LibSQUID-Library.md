@@ -104,7 +104,7 @@ int **tile_sph2xy**(int proj, ullong squid, double lon, double lat, llong tside,
 Given a projection, squid index, longitude and latitude in radians, and tside, return
 the tile x,y.  Function return is 0 on success and -1 on failure.
 
-int **(cone_search)[Cone Search]**(int proj, double lon, double lat, double srad, int kmin, int kmax,  
+int **[cone_search](Cone Search)**(int proj, double lon, double lat, double srad, int kmin, int kmax,  
 long *nfull, ullong **full_tiles, long *npart, ullong **part_tiles)  
 Given a projection, longitude, latitude, and search radius, minimum resolution, and
 maximum resolution, perform a cone search.  The full_tiles array contains a list of the
@@ -125,7 +125,7 @@ values are all in degrees for easier consumption by the user.
 **test_libsquid**  
 Test the libsquid library for consistency.  The only argument is the projection to be tested.
 
-**squidinfo**
+**squidinfo**  
 Given a projection and a squid index, return a bunch of information on it such as the resolution
 level, center, and corner coordinates.  Angles are in degrees.
 

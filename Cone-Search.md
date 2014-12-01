@@ -5,7 +5,7 @@ The output of the function is composed of two arrays; the fully contained tiles,
 partially contained tiles.  Fully contained tiles are not broken into sub-tiles so long as
 they are within the resolution limits.  
 
-The [LibSQUID Library](LibSQUID Library) wiki page for a listing of the C function for
+See the [LibSQUID Library](LibSQUID Library) wiki page for a listing of the C function for
 performing a cone search.  Additionally, there are two convenience utilities produced
 when the LibSQUID library is built, both in C (in bin/) and Python (in pysquid/bin/).
 When run without arguments, they will produce a help message.  The Python utility will
