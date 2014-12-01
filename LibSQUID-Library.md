@@ -43,11 +43,11 @@ int **squid_getface**(ullong squid)
 Given a squid index, return the [face number](Face).  
 
 int **squid2xyfk**(ullong squid, llong *x, llong *y, int *face, int *k)  
-Given a squid, return the [face coordinates](XY Coordinates), face and
+Given a squid, return the [quad-tree coordinates](XY Coordinates), face and
 resolution level.  Returns 0 on success and -1 on failure.  
 
 int **xyfk2squid**(llong x, llong y, int face, int k, ullong *squid)  
-Given face coordinates (x,y) and the face and resolution level, k, return
+Given quad-tree coordinates (x,y) and the face and resolution level, k, return
 the squid index.
 
 int **squid_tside**(int projection, int k, double cdelt, double *tside)  
