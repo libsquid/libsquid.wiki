@@ -25,7 +25,7 @@ TSC=0, CSC=1, QSC=2, HSC=3.
 
 **enum{NEAREST, BILINEAR, CSPLINE, CCONVOL}:**  Enumeration of the possible
 interpolation methods when using LibSQUID to handle images.  These interpolation
-types will be described i the section on the interp_img() function.  
+types will be described in the section on the interp_img() function.  
 
 **typedef uint64_t ullong:**  Standard type for a squid index, unsigned 64 bit
 integer.  
@@ -104,7 +104,7 @@ int **tile_sph2xy**(int proj, ullong squid, double lon, double lat, llong tside,
 Given a projection, squid index, longitude and latitude in radians, and tside, return
 the tile x,y.  Function return is 0 on success and -1 on failure.
 
-int **cone_search**(int proj, double lon, double lat, double srad, int kmin, int kmax,  
+int **(cone_search)[Cone Search]**(int proj, double lon, double lat, double srad, int kmin, int kmax,  
 long *nfull, ullong **full_tiles, long *npart, ullong **part_tiles)  
 Given a projection, longitude, latitude, and search radius, minimum resolution, and
 maximum resolution, perform a cone search.  The full_tiles array contains a list of the
@@ -133,7 +133,7 @@ level, center, and corner coordinates.  Angles are in degrees.
 Given a projection, longtiude, latitude, and resolution parameter, return the squid index.
   Angles are in degrees.
 
-**cone_search**  
+**[cone_search](Cone Search)**  
 Run the library cone search function and return the results.  Angles in degrees.
 
 **tile_sph2xy**  

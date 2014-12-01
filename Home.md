@@ -4,6 +4,8 @@ Here is a list of the primary functions in the [LibSQUID Library](LibSQUID Libra
 
 Here is how the [LibSQUID Quad-Tree Index](SQUID Index) or "SQUID" is constructed. 
 
+Here is the page on doing a [cone search](Cone Search).
+
 The four projections supported by the LibSQUID library are:  
 [TSC Projection](TSC Projection)  
 [CSC Projection](CSC Projection)  
