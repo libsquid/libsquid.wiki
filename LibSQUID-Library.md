@@ -5,7 +5,7 @@ prototypes and preprocessor macro definitions are located in the libsquid.h
 header file.  The library functions themselves are spread across three C
 files; libsquid_base.c, libsquid_projections.c, and libsquid_utils.c.  The
 library is currently built using the cmake utility.  It also has a hand
-written Make file which should work for most systems.
+written Makefile which should work for most systems.
 
 The libsquid.h header file provides the following macro definititions:  
 
@@ -67,7 +67,7 @@ failure.
 
 int **squid_corners**(int proj, ullong squid, double *lonarr, double *latarr)  
 Given a projection and a squid index return two 4 element arrays which give
-the longitude and latitude of the corners o fthe squid tile in radians.
+the longitude and latitude of the corners of the squid tile in radians.
 Function return is 0 on success and -1 on failure.
 
 void **sphdist**(double lon1, double lat1, double lon2, double lat2, double *sdist)  
@@ -75,14 +75,14 @@ Calculate the spherical distance between two points on the sphere defined
 by (lon1,lat1) and (lon2,lat2).  All angles are in radians.
 
 int **quadcube_arrange**(int face, int *fnbr, int *frot)  
-Given a face number rueturn two 5 element arrays giving the neighboring faces and
+Given a face number return two 5 element arrays giving the neighboring faces and
 their orientation in the following order [up,down,left,right,back].  The frot
 array gives the rotation of the face neighbors; 0=no rotation, 1=90 deg ccw
 (x'=-y, y'=x), 2=180 deg ccw (x'=-x, y'=-y), 3=270 deg ccw (x'=y, y'=-x).
 Function returns 0 on success and -1 on failure.
 
 int **face_range**(int face, double x, double y, int *newface, double *newx, double *newy)  
-Given a face and face coordinates, make sure hte x and y coordinates go from 0 to 1
+Given a face and face coordinates, make sure the x and y coordinates go from 0 to 1
 across the face.  If not, calculate which face the coordinates should really reside in
 and return that along with the modified x,y which are now within the 0 to 1 range.
 Function returns 0 on success and -1 on failure.
