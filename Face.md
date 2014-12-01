@@ -1,8 +1,8 @@
 ![quadtree img](images/squid_quadtree_world.jpg)
 The standard face numbering scheme is shown in the image above.  Face 0 is centered on the north
 pole while face 5 is centered on the south pole.  Faces 1-4 cover the equatorial region.
-The center longitude of face 1 is determined by the [LON_POLE](LibSQUID_Library) macro in the
-libsquid.h file in the base repository.  The default for LON_POLE is 0.  The [LON_DIR](LibSQUID_Library)
+The center longitude of face 1 is determined by the [LON_POLE](LibSQUID Library) macro in the
+libsquid.h file in the base repository.  The default for LON_POLE is 0.  The [LON_DIR](LibSQUID Library)
 macro determines whether longitude increases or decreases with increasing x.  The default
 is -1 which is set for celestial coordinates.
 
