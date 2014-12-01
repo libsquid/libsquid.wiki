@@ -18,7 +18,7 @@ face coordinates, but not necessarily the other direction.
 
 The third type is the "tile" coordinates.  These coordinates are used when a squid tile
 is further subdivided into pixels (an image).  The pixel coordinates within a tile
-(tx,ty) are related to the face coordinates using the following formulas:
+(tx,ty) are related to the face coordinates using the following formulas:  
 fx=((tx/tside)+qx)/nside  
 fy=((ty/tside)+qy)/nside  
 Where: tside is the number of pixels on the side of a tile, and nside=2*k  

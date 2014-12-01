@@ -8,19 +8,25 @@ library is currently built using the cmake utility.  It also has a hand
 written Make file which should work for most systems.
 
 The libsquid.h header file provides the following macro definititions:  
+
 **LON_DIR -1:**  Define the direction of increasing longitude relative to
 increasing x.  Typically this will be set to 1 for geocentric coordinates
-and -1 for celestial coordinates.
+and -1 for celestial coordinates.  
+
 **LON_POLE 0:**  Define the longitude (in radians) that corresponds to the
 center of [face](Face) 1.  The default setting is 0.  
+
 **KMAX 26:**  This is the maximum resolution parameter permitted by LibSQUID.
 26 is the default value and is based on defining the squid index as a 64 bit
 integer.  
+
 **enum{TSC, CSC, QSC, HSC}:**  Enumeration of the LibSQUID projection types.
 TSC=0, CSC=1, QSC=2, HSC=3.
+
 **enum{NEAREST, BILINEAR, CSPLINE, CCONVOL}:**  Enumeration of the possible
 interpolation methods when using LibSQUID to handle images.  These interpolation
 types will be described i the section on the interp_img() function.  
+
 **typedef uint64_t ullong:**  Standard type for a squid index, unsigned 64 bit
 integer.  
 
