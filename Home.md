@@ -3,7 +3,7 @@ The top-level web page is [here](http://libsquid.github.io).
 The code repository is [here](https://github.com/libsquid). 
 
 Here is a list of the primary functions in the [LibSQUID Library](LibSQUID Library).  
-Here is a list of the primary function in the [LibSQUID WCS Library](LibSQUID WCS Library).
+Here is a list of the primary functions in the [LibSQUID WCS Library](LibSQUID WCS Library).
 
 Here is how the [LibSQUID Quad-Tree Index](SQUID Index) or "SQUID" is constructed. 
 
