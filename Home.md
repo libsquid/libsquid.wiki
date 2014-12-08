@@ -1,10 +1,10 @@
 Welcome to the LibSQUID wiki.  
 The top-level web page is [here](http://libsquid.github.io).  
-The code repository is [here](https://github.com/libsquid). 
+The code repository is [here](https://github.com/libsquid).   
 The downloads page is [here](https://libsquid.github.io/downloads).
 
 Here is a list of the primary functions in the [LibSQUID Library](LibSQUID Library).  
-Here is a list of the primary functions in the [LibSQUID WCS Library](LibSQUID WCS Library).
+Here is a list of the primary functions in the [LibSQUID WCS Library](LibSQUID WCS Library).  
 Here is a description of the [LibSQUID FITS repository](LibSQUID FITS) which provides
 the **squidfits** and **squidmerge** utilities.
 
