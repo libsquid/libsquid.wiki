@@ -1,0 +1,45 @@
+The LibSQUID FITS package provides two application programs; **squidfits** and **squidmerge**.  
+
+The **squidfits** utility takes any FITS image with a valid WCS header and breaks it up into
+[SQUID Tile](SQUID Index) images at a specified [resolution level](Resolution Level).
+The original image is re-projected onto one of the four
+quad-cube projections supported by the LibSQUID Library.  Each of the SQUID tile images is updated
+with a new WCS header relative to that tile and additional information like the image center and coverage
+percentage.  As some of the resulting SQUID tile images won't be fully populated, image compression
+is necessary to make sure unnecessary space isn't consumed by the system.  The squidfits utility also
+supports four types of interpolation; nearest, bilinear, cubic spline, and cubic convolution.
+When run without arguments, squidfits produces the following help message:  
+
+> squidfits  
+
+Example usage...  
+squidfits [-c] [-f] [-i ival] [-m fname_mask] [-r rval] [-t tval] infile.fit  
+  
+        -c              compress fits output images.  
+        -f              flip x axis in output images.  
+        -i ival         interpolation type:  
+                        0 = Nearest neighbor  
+                        1 = Bilinear (default)  
+                        2 = Cubic spline  
+                        3 = Cubic convolution  
+        -m fname_mask   filename of mask.  
+        -p              projection type:  
+                        0 = TSC  
+                        1 = CSC  
+                        2 = QSC  
+                        3 = HSC (default)  
+        -r rval         tile resolution parameter, default 3.  
+        -t tval         # pix on side of tile, calculated if not set.  
+  
+  
+The *squidmerge* utility takes a list of SQUID tile images and merges them.  It will take the first
+tile image in the list of arguments and add any non-zero pixels from the next image in the list
+to any zero valued pixels in the original image.  The same is then done for each of the subsequent
+images in the argument list.  When called without arguments, squidmerge produces a very simple
+help message.  
+
+> squidmerge  
+
+Calling sequence: squidmerge infile1 ... infileN outfile  
+
+
