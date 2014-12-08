@@ -10,11 +10,11 @@ is necessary to make sure unnecessary space isn't consumed by the system.  The s
 supports four types of interpolation; nearest, bilinear, cubic spline, and cubic convolution.
 When run without arguments, squidfits produces the following help message:  
 
- > squidfits  
+> > squidfits  
 
- Example usage...  
- squidfits [-c] [-f] [-i ival] [-m fname_mask] [-r rval] [-t tval] infile.fit  
-   
+>Example usage...  
+>squidfits [-c] [-f] [-i ival] [-m fname_mask] [-r rval] [-t tval] infile.fit  
+>   
         -c              compress fits output images.  
         -f              flip x axis in output images.  
         -i ival         interpolation type:  
@@ -29,8 +29,7 @@ When run without arguments, squidfits produces the following help message:
                         2 = QSC  
                         3 = HSC (default)  
         -r rval         tile resolution parameter, default 3.  
-        -t tval         # pix on side of tile, calculated if not set.  
-  
+        -t tval         # pix on side of tile, calculated if not set.    
   
 The **squidmerge** utility takes a list of SQUID tile images and merges them.  It will take the first
 tile image in the list of arguments and add any non-zero pixels from the next image in the list
@@ -38,8 +37,8 @@ to any zero valued pixels in the original image.  The same is then done for each
 images in the argument list.  When called without arguments, squidmerge produces a very simple
 help message.  
 
- > squidmerge  
- 
- Calling sequence: squidmerge infile1 ... infileN outfile  
+>  > squidmerge  
+> 
+>Calling sequence: squidmerge infile1 ... infileN outfile  
 
 
