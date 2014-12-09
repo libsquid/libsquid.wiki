@@ -10,5 +10,5 @@ The (squidfits)[LibSQUID FITS] utility currently uses the Rice compression algor
 by default, but can be modified to use any of the compression algorithms supported
 by CFITSIO.  The plot below shows a comparison between the Rice, GZIP, and HCompress
 algorithms on SQUID tile images with various levels of coverage.  
-![images/fits_compression.png]
+![fits compression](images/fits_compression.png)
 
