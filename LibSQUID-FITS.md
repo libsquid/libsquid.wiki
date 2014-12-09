@@ -5,7 +5,8 @@ The **squidfits** utility takes any FITS image with a valid WCS header and break
 The original image is re-projected onto one of the four
 quad-cube projections supported by the LibSQUID Library.  Each of the SQUID tile images is updated
 with a new WCS header relative to that tile and additional information like the image center and coverage
-percentage.  As some of the resulting SQUID tile images won't be fully populated, image compression
+percentage.  As some of the resulting SQUID tile images won't be fully populated,
+[image compression](FITS Compression)
 is necessary to make sure unnecessary space isn't consumed by the system.  The squidfits utility also
 supports four types of [interpolation](Interpolation); nearest, bilinear, cubic spline, and cubic convolution.
 When run without arguments, squidfits produces the following help message:  
