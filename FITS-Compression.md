@@ -6,7 +6,7 @@ to the user.  Compressed images are read and written just as if they were uncomp
 CFITSO currently supports 4 types of compression algorithms; Rice, GZIP, HCompress, and PLIO.
 The Rice, GZIP, and PLIO algorithms are all lossless while the HCompress algorithm
 can be either lossless or lossy.
-The (squidfits)[LibSQUID FITS] utility currently uses the Rice compression algorithm
+The [squidfits](LibSQUID FITS) utility currently uses the Rice compression algorithm
 by default, but can be modified to use any of the compression algorithms supported
 by CFITSIO.  The plot below shows a comparison between the Rice, GZIP, and HCompress
 algorithms on SQUID tile images with various levels of coverage.  
