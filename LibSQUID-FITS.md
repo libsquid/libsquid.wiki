@@ -12,7 +12,7 @@ supports four types of [interpolation](Interpolation); nearest, bilinear, cubic 
 When run without arguments, squidfits produces the following help message:  
 
 >Example usage...  
->squidfits [-c] [-f] [-i ival] [-m fname_mask] [-r rval] [-t tval] infile.fit  
+>squidfits [args] infile.fit  
 >   
         -c              compress fits output images.  
         -f              flip x axis in output images.  
@@ -27,6 +27,13 @@ When run without arguments, squidfits produces the following help message:
                         1 = CSC  
                         2 = QSC  
                         3 = HSC (default)  
+        -b              output image data type (new for v0.6)
+                        1 = int16
+                        2 = uint16
+                        3 = int32
+                        4 = uint32
+                        5 = float
+                        6 = double (default)
         -r rval         tile resolution parameter, default 3.  
         -t tval         # pix on side of tile, calculated if not set.    
   
