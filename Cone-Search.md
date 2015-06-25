@@ -7,9 +7,9 @@ they are within the resolution limits.
 
 See the [LibSQUID Library](LibSQUID Library) wiki page for a listing of the C function for
 performing a cone search.  Additionally, there are two convenience utilities produced
-when the LibSQUID library is built, both in C (in bin/) and Python (in pysquid/bin/).
-When run without arguments, they will produce a help message.  The Python utility will
-also produce a plot so long as the matplotlib Python module is installed.
+when the LibSQUID library is built, both in C (in libsquid/bin/) and Python
+(in libsquid_python/bin/).  When run without arguments, they will produce a help message.
+The Python utility will also produce a plot so long as the matplotlib Python module is installed.
 
 The following is the help message from the Python cone search utility.  
 **$ ./cone_search.py**  
