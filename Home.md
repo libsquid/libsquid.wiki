@@ -7,6 +7,7 @@ Here is a list of the primary functions in the [LibSQUID Library](LibSQUID Libra
 Here is a list of the primary functions in the [LibSQUID WCS Library](LibSQUID WCS Library).  
 Here is a description of the [LibSQUID FITS repository](LibSQUID FITS) which provides
 the **squidfits** and **squidmerge** utilities.
+Here is a description of the [LibSQUID Python Module](LibSQUID Python).
 
 Here is how the [LibSQUID Quad-Tree Index](SQUID Index) or "SQUID" is constructed. 
 
