@@ -15,7 +15,6 @@ When run without arguments, squidfits produces the following help message:
 >squidfits [args] infile.fit  
 >   
         -c              compress fits output images.  
-        -f              flip x axis in output images.  
         -i ival         interpolation type:  
                         0 = Nearest neighbor  
                         1 = Bilinear (default)  
