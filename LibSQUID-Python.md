@@ -119,5 +119,5 @@ search radius (in radians) and minimum and maximum resolution levels, return
 arrays of the fully contained squid ids and partially contained squid ids.
 The fully contained squid ids will be returned at the smallest resolution level
 possible whereas all of the partially contained squid ids will be at kmax.
-See [Resolution Level](Resolution Level).
+See [Cone Search](Cone Search).
 
