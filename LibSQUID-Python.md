@@ -31,7 +31,7 @@ The following projections are supported:
 The following functions are provided:  
 
 **sdist=sphdist(lon1, lat1, lon2, lat2)**  
-Calculate the angular distnace between two points on a sphere.  Angles in radians.  
+Calculate the angular distance between two points on a sphere.  Angles in radians.  
 
 **isvalid=squid_validate(squid)**  
 Check if a given squid id value is valid (possible).
@@ -119,4 +119,5 @@ search radius (in radians) and minimum and maximum resolution levels, return
 arrays of the fully contained squid ids and partially contained squid ids.
 The fully contained squid ids will be returned at the smallest resolution level
 possible whereas all of the partially contained squid ids will be at kmax.
+See [Resolution Level](Resolution Level).
 
