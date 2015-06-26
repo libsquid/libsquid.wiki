@@ -10,7 +10,7 @@ The basic process to build the Python module is as follows:
  **> git clone https://github.com/libsquid/libsquid_python.git**  
 3) CD into the Python directory and copy over source files  
  **> cd libsquid_python**  
- **> cp ../libsquid/*.c ../libsquid/*.h .  
+ **> cp ../libsquid/*.c ../libsquid/*.h .**  
 4) Edit setup.py to reflect version number in libsquid.h  
 5) Run setup.py to build python module  
  **> python setup.py build_ext**  
@@ -30,7 +30,10 @@ The following projections are supported:
 
 The following functions are provided:  
 
+**sdist=pysquid.sphdist(lon1, lat1, lon2, lat2)**  
 Calculate the angular distnace between two points on a sphere.  Angles in radians.  
- **sdist=pysquid.sphdist(lon1, lat1, lon2, lat2)**  
 
+**(success,newface,newx,newy)=face_range(face, x, y)**  
+For x,y coordinates on a given face, computer a new face,x,y if the original
+x,y coordinates are outside the range of the original face.
 
