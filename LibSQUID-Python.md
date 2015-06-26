@@ -33,18 +33,16 @@ The following functions are provided:
 **sdist=sphdist(lon1, lat1, lon2, lat2)**  
 Calculate the angular distnace between two points on a sphere.  Angles in radians.  
 
-**(success,newface,newx,newy)=face_range(face, x, y)**  
-For x,y coordinates on a given face, computer a new face,x,y if the original
-x,y coordinates are outside the range of the original face.
-
 **isvalid=squid_validate(squid)**  
 Check if a given squid id value is valid (possible).
 
 **k=squid_getres(squid)**  
 Get the resolution level, k, for a given squid id.
+See [Resolution Level](Resolution Level).
 
 **face=squid_getface(squid)**  
 Get the face number for a given squid id.
+See [Face](Face).
 
 **(success,lon,lat)=squid2sph(projection,squid)**  
 For a given projection and squid id, return the longitude and
@@ -54,24 +52,43 @@ latitude of the squid tile center in radians.
 For a given projection, longitude, latitude (in radians) and resolution
 level, return the squid id.
 
-**(success,x,y,face,k)=squid2xyfk(squid)**  
-For a given squid id, return the "face" x,y coordinates, the face number,
-and the resolution level.
-
-**(success,squid)=xyfk2squid(x,y,face,k)**  
-For a given "face" x,y, face value, and resolution, return the squid id.
+**(success,lon[4],lat[4])=squid_corners(projection,squid)**  
+For a given projection and squid id, return the longitude and latitude of
+the four corners of the squid tile.
 
 **face=quadcube_getface(lon,lat)**  
 For a given longitude and latitude (in radians) return the face number
 for the TSC, CSC, and QSC projections.
+See [Face](Face).
 
 **face=hsc_getface(lon,lat)**  
 For a given longitude and latitude (in radians) return the face number
 for the HSC projection.
+See [Face](Face).
 
-**(success,lon[4],lat[4])=squid_corners(projection,squid)**  
-For a given projection and squid id, return the longitude and latitude of
-the four corners of the squid tile.
+**(success,lon,lat)=xyf2sph(projection,x,y,face)**  
+For a given projection, face, and x,y "face" coordinates return the
+longitude and latitude in radians.
+See [XY Coordinates](XY Coordinates).
+
+**(success,x,y,face)=sph2xyf(projection,lon,lat)**  
+For a given projection, longitude and latitude in radians, return the
+face and x,y "face" coordinates.
+See [XY Coordinates](XY Coordinates).
+
+**(success,newface,newx,newy)=face_range(face, x, y)**  
+For x,y coordinates on a given face, computer a new face,x,y if the original
+x,y coordinates are outside the range of the original face.
+See [XY Coordinates](XY Coordinates).
+
+**(success,x,y,face,k)=squid2xyfk(squid)**  
+For a given squid id, return the "face" x,y coordinates, the face number,
+and the resolution level.
+See [XY Coordinates](XY Coordinates).
+
+**(success,squid)=xyfk2squid(x,y,face,k)**  
+For a given "face" x,y, face value, and resolution, return the squid id.
+See [XY Coordinates](XY Coordinates).
 
 **(success, tside)=squid_tside(projection,k,cdelt)**  
 For a given projection, resolution (k), and cdelt (deg/pix) return the number of
@@ -79,23 +96,17 @@ pixels on the side of a squid tile of resolution k.  Note that the return value
 is of type double.  The projection value is ignored, it is only there for backward
 compatibility for earlier versions.
 
-**(success,lon,lat)=xyf2sph(projection,x,y,face)**  
-For a given projection, face, and x,y "face" coordinates return the
-longitude and latitude in radians.
-
-**(success,x,y,face)=sph2xyf(projection,lon,lat)**  
-For a given projection, longitude and latitude in radians, return the
-face and x,y "face" coordinates.
-
 **(success,lon,lat)=tile_xy2sph(projection,squid,x,y,nside)**  
 For "tile" coordinates x,y on a squid tile (i.e. image) with nside pixels
 on a side and given id and projection, return the longitude and latitude in
 radians.
+See [XY Coordinates](XY Coordinates).
 
 **(success,x,y)=tile_sph2xy(projection,squid,lon,lat,nside)**  
 For a given longitude and latitude (in radians) on a squid tile (i.e. image)
 with nside pixels on a side and given id and projection return the "tile"
 (image) x,y coordinates.
+See [XY Coordinates](XY Coordinates).
 
 **(success,lon,lat)=tile_nearest(projection,squid,lons,lats)**  
 For any given point on the sphere, lons and lats (in radians), and squid tile
