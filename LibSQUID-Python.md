@@ -2,7 +2,11 @@ The LibSQUID Python respoitory provides tools that use the
 SWIG and Distutils utilities to convert the C source code in the
 base [LibSQUID Library](LibSQUID Library) to a Python module.
 
-The basic process to build the Python module is as follows:
+You can download a Linux rpm from the [download](http://libsquid.github.io/downloads/pysquid/)
+section and install it.  Or you can download the tar.gz file from the same location, unpack it,
+and follow steps 5 and 6 below.
+
+The basic process to build the Python module from scratch is as follows:
 
 1) Clone the base LibSQUID library.  
  **> git clone https://github.com/libsquid/libsquid.git**  
